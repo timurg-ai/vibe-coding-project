@@ -21,7 +21,7 @@ _Tick the scenario you built in Lab 1 (the same one you selected in the lab guid
 
 - **What I built:** First Screen Method (Pure Instinct)
 - **Tool used:** Codex
-- **Shareable link:** https://chatgpt.com/s/cx_6b1439c883f8819182aca2fb38c8a93d
+- **Shareable link:** https://github.com/timurg-ai/vibe-coding-project/blob/main/01-velocity/dashboard-preview.html
 
 ## Show & Swap read
 
